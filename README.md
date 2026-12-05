@@ -1,6 +1,6 @@
 # Nudge: the posture robot for your desk
 Nudge is a little desk buddy that keeps an eye on your posture while you work. Your webcam watches how you sit, a dashboard in your browser shows how you’re doing, and a small ESP32 robot reacts right there on your desk.
-It works on Windows, macOS and Linux with any normal webcam. The robot connects over USB or Wi-Fi. A few extras only work on macOS for now, and I’ve marked those with **(macOS)**.
+It works on Windows, macOS and Linux with any normal webcam. The robot connects over USB. The older carrier-board firmware also did Wi-Fi. A few extras only work on macOS for now, and I’ve marked those with **(macOS)**.
 ## What it does
 - **Posture coaching:** It notices when you slouch, lean in, tilt your shoulders or crane your head. The robot’s face turns worried, then grumpy, and its light goes amber, then red.
 - **Water reminders:** Every 30 minutes, with a daily goal of 8 glasses.
@@ -110,7 +110,7 @@ The last big failure was that the dashboard was not working with the robot. I so
 | Posture detection | Working |
 | Robot face on the screen | Working |
 | LED and touch sensor | Working |
-| Basic robot firmware | Working |
+| Basic robot firmware | Compiles, not run on the B1 board yet |
 | Nudge voice assistant | Working in the laptop app |
 | Dashboard | Working |
 | Stage 1 prototype wiring | Working |
@@ -131,7 +131,8 @@ The big Python app and the dashboard are in a private repository. This repositor
 |---|---|
 | Enclosure files | `enclosure/` |
 | PCB files | `pcb/` |
-| Basic robot firmware | `firmware/` |
+| Basic robot firmware | `firmware/nudge_b1/` |
+| Board settings, pins and serial commands | `firmware/NOTES.md` |
 | Documents | `docs/` |
 | Pictures | `docs/images/` |
 | Bill of materials | In this README, and in `bom.csv` |
@@ -151,6 +152,8 @@ nudge-robot-design/
     step/
     stl/
   firmware/
+    NOTES.md
+    nudge_b1/
   pcb/
 ```
 ## License
