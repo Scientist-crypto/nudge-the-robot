@@ -7,7 +7,7 @@ No,Part,Quantity,Price (USD),Link,Notes
 6,"MMBT3904 transistor, SOT-23",1,0.14,https://www.digikey.com/en/products/detail/onsemi/MMBT3904/458868,Switches the vibration motor.
 7,"1N4148W diode, SOD-123",1,0.012,https://robu.in/product/1n4148ws-slkor-75v-1-25v-4ns-150ma-sod-323-switching-diodes-rohs/,Flyback diode across the motor.
 8,"1 A resettable fuse, 1206",1,0.45,https://www.mouser.com/en/c/circuit-protection/thermistors/resettable-fuses-pptc/,On the incoming USB 5 V.
-9,"USB-C receptacle, HRO TYPE-C-31-M-12",1,0.086,https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C16594,Power and serial over one cable.
+9,"USB-C receptacle, HRO TYPE-C-31-M-12",1,0.086,https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948,Power and serial over one cable. LCSC C165948.
 10,"JST PH 8 pin vertical SMD, B8B-PH-SM4-TB",1,0.88,https://www.digikey.in/en/products/detail/jst-sales-america-inc/B8B-PH-SM4-TB/926647,Screen cable. LCSC C495548.
 11,"JST PH 4 pin vertical SMD, B4B-PH-SM4-TB",2,1.32,https://www.digikey.in/en/products/detail/jst-sales-america-inc/B4B-PH-SM4-TB/926643,"One for the LED, one for the touch sensor. LCSC C160354."
 12,"JST PH 2 pin vertical SMD, B2B-PH-SM4-TB",1,0.47,https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-PH-SM4-TB/926641,Vibration motor. LCSC C160352.
