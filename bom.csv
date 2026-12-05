@@ -1,34 +1,27 @@
-Part,Quantity,Link
-"Nudge B1 core PCB, 43 x 50 mm, 2 layer",1,
-ESP32-C3-MINI-1-H4X module,1,
-"TLV1117LV33 regulator, SOT-223",1,
-"USBLC6-2SC6, SOT-23-6",1,
-"SN74AHCT1G125 buffer, SOT-23-5",1,
-"MMBT3904 transistor, SOT-23",1,
-"1N4148W diode, SOD-123",1,
-"1 A resettable fuse, 1206",1,
-"USB-C receptacle, HRO TYPE-C-31-M-12",1,
-"JST PH 8 pin vertical SMD, B8B-PH-SM4-TB",1,
-"JST PH 4 pin vertical SMD, B4B-PH-SM4-TB",2,
-"JST PH 2 pin vertical SMD, B2B-PH-SM4-TB",1,
-"Tactile button, XKB TS-1187A",2,
-5.1k resistor 0603,2,
-10k resistor 0603,6,
-22R resistor 0603,2,
-33R resistor 0603,2,
-330R resistor 0603,1,
-470R resistor 0603,2,
-22R resistor 1206,1,
-100nF capacitor 0603,4,
-1uF capacitor 0603,1,
-10uF capacitor 0805,3,
-22uF capacitor 0805,1,
-"2.0 inch ST7789V colour screen, 240x320, 8 pin",1,
-WS2812B 5050 RGB LED,1,
-TTP223 capacitive touch sensor,1,
-3 V coin vibration motor,1,
-USB-C data cable,1,
-PLA filament,about 90 g,
-Translucent or white PLA or PETG,about 12 g,
-JST PH cables and jumper wires,about 14,
-"M2 screws, 6 to 8 mm",4 to 6,
+No,Part,Quantity,Price (USD),Link,Notes
+1,"Nudge B1 core PCB, 43 x 50 mm, 2 layer",1,70,https://jlcpcb.com,The custom board. Ordered from JLCPCB. Gerbers in `pcb/`.
+2,ESP32-C3-MINI-1-H4X module,1,2.79,https://robu.in/product/espressif-esp32-c3-mini-1-h4-module/,"The brain. Soldered straight onto the board, not a carrier. LCSC C41349510."
+3,"TLV1117LV33 regulator, SOT-223",1,0.39,https://www.ti.com/product/de-de/TLV1117LV/part-details/TLV1117LV33DCYR,Makes 3.3 V from the USB 5 V.
+4,"USBLC6-2SC6, SOT-23-6",1,0.15,https://jlcpcb.com/partdetail/Stmicroelectronics-USBLC62SC6/C7519,ESD protection on the USB lines.
+5,"SN74AHCT1G125 buffer, SOT-23-5",1,0.13,https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf,Shifts the LED data line from 3.3 V to 5 V. LCSC C7484.
+6,"MMBT3904 transistor, SOT-23",1,0.14,https://www.digikey.com/en/products/detail/onsemi/MMBT3904/458868,Switches the vibration motor.
+7,"1N4148W diode, SOD-123",1,0.012,https://robu.in/product/1n4148ws-slkor-75v-1-25v-4ns-150ma-sod-323-switching-diodes-rohs/,Flyback diode across the motor.
+8,"1 A resettable fuse, 1206",1,0.45,https://www.mouser.com/en/c/circuit-protection/thermistors/resettable-fuses-pptc/,On the incoming USB 5 V.
+9,"USB-C receptacle, HRO TYPE-C-31-M-12",1,0.086,https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C16594,Power and serial over one cable.
+10,"JST PH 8 pin vertical SMD, B8B-PH-SM4-TB",1,0.88,https://www.digikey.in/en/products/detail/jst-sales-america-inc/B8B-PH-SM4-TB/926647,Screen cable. LCSC C495548.
+11,"JST PH 4 pin vertical SMD, B4B-PH-SM4-TB",2,1.32,https://www.digikey.in/en/products/detail/jst-sales-america-inc/B4B-PH-SM4-TB/926643,"One for the LED, one for the touch sensor. LCSC C160354."
+12,"JST PH 2 pin vertical SMD, B2B-PH-SM4-TB",1,0.47,https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-PH-SM4-TB/926641,Vibration motor. LCSC C160352.
+13,"Tactile button, XKB TS-1187A",2,0.08,https://jlcpcb.com/partdetail/TS-1187A-C-D-B/C318888,RESET and BOOT.
+14,0603 resistors,15,0.30,https://robu.in/product/0603waf182jt5e-royal-ohm-100mw-thick-film-resistors-75v-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-18-2%25cf%2589-0603-chip-resistor-surface-mount-rohs/,"2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R."
+15,"22R resistor, 1206",1,0.13,https://www.mouser.com/en/c/passive-components/resistors/smd-resistors-chip-resistors/current-sense-resistors/,In series with the motor.
+16,0603 capacitors,5,0.105,https://robu.in/product/10uf-10000nf-50v-capacitor-0603-smd-package-pack-of-5/,"4 x 100nF, 1 x 1uF."
+17,0805 capacitors,4,0.34,https://robu.in/product/10nf-0805-surface-mount-multilayer-ceramic-capacitor-pack-of-50/,"3 x 10uF, 1 x 22uF."
+18,"2.0 inch ST7789V colour screen, 240x320, 8 pin",1,4.36,https://www.buydisplay.com/2-inch-240x320-ips-tft-lcd-display-with-connector-fpc,The face. Plugs into the 8 pin connector.
+19,WS2812B 5050 RGB LED,1,0.85,https://robu.in/product/16bit-ws2812b-5050-rgb-led-built-in-full-color-driving-lights-circular-development-board/,The LED that glows through the top panel. Data goes through the 5 V buffer.
+20,TTP223 capacitive touch sensor,1,0.16,https://robocraze.com/products/ttp223-touch-switch-module,In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic.
+21,3 V coin vibration motor,1,0.24,https://kitsguru.com/products/1027-10mm-diameter-2-7mm-width-flat-button-coin-type-micro-vibrator-motor-3v,On the 2 pin cable.
+22,USB-C data cable,1,1.32,https://www.digikey.com/en/products/filter/usb-cables/455,"Careful, some cheap cables only charge."
+23,"PLA filament (shell, bezel, base, mount)",about 90 g,0.77,https://www.walmart.com/ip/Befenybay-3D-Printer-Filament-Holder-Universal-Adjustable-26-126mm-Filament-Mount-Rack-Bracket-PLA-ABS-Nylon-Wood-TPU-Other-3D-Printing-Material/1645412236,Any opaque colour works.
+24,Translucent or white PLA or PETG (top panel),about 12 g,0.10,https://www.ebay.com/itm/800611113682,Lets the LED glow through.
+25,JST PH cables and jumper wires,about 14,1.08,https://www.amazon.in/Male-Female-Connector-Pieces-Unbranded-connector/dp/B0HQWWXTKL?th=1,"For the screen, LED, touch sensor and motor."
+26,"M2 screws, 6 to 8 mm",4 to 6,0.23,https://onlyscrews.in/products/m2-x-6mm-phillips-round-head-laptop-screw,For the mount and the base.
