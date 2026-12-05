@@ -16,9 +16,9 @@ It works on Windows, macOS and Linux with any normal webcam. The robot connects 
 
 ## Features
 Here’s what Nudge does today, and what’s still on the way.
-<img width="3024" height="4032" alt="IMG_3343" src="https://github.com/user-attachments/assets/dec1ed96-d9a5-4eed-8b94-9c29a14aeb27" />
+<img width="1200" height="1600" alt="IMG_3343" src="docs/images/prototype-sleeping.jpg" />
 
-<img width="3024" height="4032" alt="IMG_3340" src="https://github.com/user-attachments/assets/da49e06c-1672-4613-afe4-ce5be764a352" />
+<img width="1200" height="1600" alt="IMG_3340" src="docs/images/prototype-front.jpg" />
 
 
 
