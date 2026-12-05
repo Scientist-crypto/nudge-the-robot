@@ -1387,7 +1387,7 @@
 			(uuid "04eec2d5-a1ac-5411-95ed-2f596a64c976")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3dmodels/XKB_TS-1187A-C-D-B.step"
+		(model "${KIPRJMOD}/3dmodels/XKB_TS-1187A-B-A-B.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6203,7 +6203,7 @@
 			(uuid "a6c92884-0ae9-5960-b6e2-22bf6ce80d92")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3dmodels/XKB_TS-1187A-C-D-B.step"
+		(model "${KIPRJMOD}/3dmodels/XKB_TS-1187A-B-A-B.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

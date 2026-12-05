@@ -56,7 +56,7 @@ This is the Nudge B1 core, my custom 2 layer PCB. The 3D views come straight fro
   <img src="docs/images/pcb-3d-bottom.png" alt="Nudge B1 core PCB, 3D render, bottom" width="48%">
 </p>
 
-The JST connector 3D models are not in this repo because JST's license does not allow redistributing them. The board files and gerbers are complete without them.
+The JST connector 3D models are not in this repo because JST's license does not allow redistributing them, and the button model comes from the LCSC part page for C318884, so it isn't included either. The board files and gerbers are complete without them.
 
 ### Bill of materials
 Parts 2 to 17 are soldered onto it, and parts 18 to 26 plug into it or go around it. Prices and buying links are in the table.
