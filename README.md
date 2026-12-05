@@ -78,8 +78,8 @@ Parts 2 to 17 are soldered onto it, and parts 18 to 26 plug into it or go around
 | 13 | Tactile button, XKB TS-1187A | 2 | $0.08 | https://jlcpcb.com/partdetail/TS-1187A-C-D-B/C318888 | RESET and BOOT. |
 | 14 | 0603 resistors | 15 | $0.30 | https://robu.in/product/0603waf182jt5e-royal-ohm-100mw-thick-film-resistors-75v-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-18-2%25cf%2589-0603-chip-resistor-surface-mount-rohs/ | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
 | 15 | 22R resistor, 1206 | 1 | $0.13 | https://www.mouser.com/en/c/passive-components/resistors/smd-resistors-chip-resistors/current-sense-resistors/ | In series with the motor. |
-| 16 | 0603 capacitors | 5 | $0.105 | https://robu.in/product/10uf-10000nf-50v-capacitor-0603-smd-package-pack-of-5/ | 4 x 100nF, 1 x 1uF. |
-| 17 | 0805 capacitors | 4 | $0.34 | https://robu.in/product/10nf-0805-surface-mount-multilayer-ceramic-capacitor-pack-of-50/ | 3 x 10uF, 1 x 22uF. |
+| 16 | 0603 capacitors | 5 | $0.105 | https://jlcpcb.com/partdetail/CC0603KRX7R9BB104/C14663 | 4 x 100nF (LCSC C14663), 1 x 1uF (LCSC C17032). |
+| 17 | 0805 capacitors | 4 | $0.34 | https://jlcpcb.com/partdetail/CL21A106KAYNNNE/C15850 | 3 x 10uF (LCSC C15850), 1 x 22uF (LCSC C45783). |
 | 18 | 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | $4.36 | https://www.buydisplay.com/2-inch-240x320-ips-tft-lcd-display-with-connector-fpc | The face. Plugs into the 8 pin connector. |
 | 19 | WS2812B 5050 RGB LED | 1 | $0.85 | https://robu.in/product/16bit-ws2812b-5050-rgb-led-built-in-full-color-driving-lights-circular-development-board/ | The LED that glows through the top panel. Data goes through the 5 V buffer. |
 | 20 | TTP223 capacitive touch sensor | 1 | $0.16 | https://robocraze.com/products/ttp223-touch-switch-module | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. |
