@@ -139,7 +139,7 @@ The big Python app and the dashboard are in a private repository. This repositor
 
 ### Repository layout
 ```text
-nudge-robot-design/
+nudge-the-robot/
   README.md
   LICENSE
   bom.csv
