@@ -42,6 +42,9 @@ build if the setting is wrong.
 Reset is on the EN pin. The screen backlight is tied to 3V3, so there is no brightness
 control for it. GPIO2 and GPIO8 are strapping pins and GPIO4 is not connected.
 
+The pin order on 8 pin ST7789V modules is not the same from every seller, so check your
+module against J2 before you plug it in.
+
 ## Serial commands
 
 115200 baud, one command per line.
@@ -58,13 +61,3 @@ control for it. GPIO2 and GPIO8 are strapping pins and GPIO4 is not connected.
 
 It prints `TOUCH TAP`, `TOUCH DOUBLE` or `TOUCH HOLD` when the head is touched, and
 `HELLO nudge-b1` when it starts.
-
-## Things to check on the first real board
-
-- The screen. The pin order on 8-pin ST7789V modules changes between sellers, so check
-  the module against J2 before powering it up.
-- If the picture is sideways or upside down, change `SCREEN_ROTATION` (0 to 3).
-- If the picture is blank or the colours are noisy, try `DISPLAY_SPI_MODE = SPI_MODE3`.
-- If the colours look inverted, add `tft.invertDisplay(false);` after `tft.init()`.
-- The motor. Change the pulse lengths in the `BUZZ_` arrays if the buzz is too weak or
-  too harsh.
