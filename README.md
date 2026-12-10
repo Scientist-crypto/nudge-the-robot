@@ -1,51 +1,51 @@
 # Nudge: the posture robot for your desk
-Nudge is a little desk buddy that keeps an eye on your posture while you work. Your webcam watches how you sit, a dashboard in your browser shows how you’re doing, and a small ESP32 robot reacts right there on your desk.
-It works on Windows, macOS and Linux with any normal webcam. The robot connects over USB. The older carrier-board firmware also did Wi-Fi. A few extras only work on macOS for now, and I’ve marked those with **(macOS)**.
+Nudge is a small robot that sits on my desk and bugs me when I slouch. The webcam on the laptop watches how I'm sitting, there's a dashboard in the browser, and the robot (an ESP32) pulls a face.
+
+Works on Windows, macOS and Linux with any webcam. The robot plugs in over USB (the older carrier board version also did Wi-Fi). Some extras are macOS only for now, I marked them (macOS).
 ## What it does
-- **Posture coaching:** It notices when you slouch, lean in, tilt your shoulders or crane your head. The robot’s face turns worried, then grumpy, and its light goes amber, then red.
-- **Water reminders:** Every 30 minutes, with a daily goal of 8 glasses.
-- **Eye breaks (20-20-20):** Every 20 minutes, look at something about 20 feet away for 20 seconds.
-- **Stretch breaks:** After 45 minutes of sitting without a break. If you leave your desk for more than a minute, that counts as a break.
-- **Focus timer:** 25 minutes of work, then a 5 minute break (Pomodoro style).
-- **Achievements and high fives:** When you hit a goal, the robot asks for a high five. Tap the touch sensor on its head to give it one.
-- **Daily stats:** Good-posture percentage, time at your desk, best streak, a posture chart for the day and an activity log.
-- **Desktop notifications** for reminders and achievements **(macOS)**.
-- **Spoken messages and sounds (macOS):** Posture warnings, praise, reminders and timer events are said out loud, and the robot’s sounds play through your speakers. The dashboard’s own click sounds work in any browser.
-- **Nudge, the robot’s AI assistant:** Say *“Hey Nudge”*. It’s the robot’s personality. It speaks up on its own (reminders, welcome-backs, meeting heads-ups), and it can control the robot, phone you, search the web and remember things about you. On macOS it can also run your computer (terminal, apps, your screen). It can also run on its own, without the camera. [More below](#the-nudge-assistant).
-- You can change all of these in the dashboard’s **Settings**.
+- Tells you when you slouch, lean in or crane your neck. The face goes worried, then grumpy, and the light goes amber then red.
+- Reminds you to drink water every 30 minutes (goal is 8 glasses).
+- Every 20 minutes it asks you to look far away for 20 seconds, the 20-20-20 thing.
+- If you've been sitting 45 minutes it tells you to stretch. Getting up for more than a minute counts.
+- Has a 25/5 focus timer.
+- Asks for a high five when you hit a goal. You tap its head.
+- Keeps stats for the day: how much of it you sat well, time at the desk, best streak, a chart and a log.
+- Desktop notifications (macOS)
+- It talks and makes sounds through your speakers (macOS). The dashboard clicks work in any browser.
+- You can say "Hey Nudge" and talk to it. It can control the robot, call your phone, search the web and remember stuff about you. On macOS it can also run things on your computer. It works without the camera too. [more on this](#the-nudge-assistant)
+
+All of this can be changed in Settings on the dashboard.
 
 ## Features
-Here’s what Nudge does today, and what’s still on the way.
+What works so far and what doesn't yet:
+
 <img width="1200" height="1600" alt="IMG_3343" src="docs/images/prototype-sleeping.jpg" />
 
 <img width="1200" height="1600" alt="IMG_3340" src="docs/images/prototype-front.jpg" />
 
-
-
-
 | Feature | Status |
 |---|---|
-| **Private posture detection.** Your laptop’s webcam is analysed on the laptop itself. No video or pictures ever leave your computer, and nothing is recorded. | Working |
-| **No false alarms for normal movement.** Looking down at the keyboard, reaching for a drink or turning to a second screen doesn’t count as slouching. A problem has to last for a while before Nudge reacts. | Working |
-| **A face that reacts.** A 2.0” colour screen shows happy, calm, worried, grumpy, sleepy, love, thinking and surprised faces, with smooth animation and blinking. | Working |
-| **A glowing, touch-sensitive top.** An RGB LED lights up a translucent panel in the colour of Nudge’s mood. A touch sensor underneath feels taps, double-taps and holds. | Working |
-| **Nudge, the voice assistant.** Say *“Hey Nudge”* to ask questions, set timers, control your laptop or check your day. It talks through your own speakers, so the robot itself needs no speaker or microphone. | Working (laptop app) |
-| **Smart breaks.** Water, stretch and 20-20-20 eye break reminders, plus a heads-up before calendar events so it doesn’t interrupt a meeting. | Partly built: reminders and calendar heads-ups work, planning breaks around meetings is next |
-| **“Thinking moment” check-ins.** When you lean back or stare away from the screen for a while, Nudge waits, then checks in gently instead of telling you off. | Planned |
-| **Keyboard and mouse signals.** Typing and mouse activity show whether you’re focused, reading or away, so Nudge picks a good moment to speak up. It only sees activity levels, never what you type. | Planned |
-| **A tough 3D-printed body.** A 5-part design: shell, bezel, glowing top panel, base and display mount. | In progress |
-| **One USB-C cable.** An ESP32-C3 gets power and data over the same cable, so there’s no battery and no pairing. | Working |
+| Posture detection runs on your own laptop. No video gets sent anywhere or saved. | Working |
+| It ignores normal stuff like looking at the keyboard or grabbing a drink. You have to slouch for a bit before it says anything. | Working |
+| Face on a 2.0" screen: happy, calm, worried, grumpy, sleepy, love, thinking, surprised. It blinks. | Working |
+| The top lights up in its mood colour, and you can tap, double tap or hold it | Working |
+| "Hey Nudge" voice assistant. Uses your laptop speakers, so there's no mic or speaker in the robot. | Working (laptop app) |
+| Break reminders, and a heads up before calendar events | Reminders and calendar work. Planning breaks around meetings isn't done |
+| Checking in when you've been staring away for a while, instead of telling you off | Not started |
+| Using keyboard and mouse activity to pick a good time to talk (not what you type, just how busy you are) | Not started |
+| 3D printed body: shell, bezel, top panel, base, display mount | Still working on it |
+| Just one USB-C cable, no battery | Working |
+
 ## How it works
-The way I think about it: your laptop is the brain and the robot is the body. The laptop does all the heavy thinking. The robot just gets short text commands over USB, things like “look worried” or “show a water reminder”, and sends back touches like “tapped” or “held”. That keeps the robot cheap and simple, and the hard work runs on a computer you already own.
+Basically the laptop does all the thinking and the robot just does what it's told. The laptop sends it short messages over USB like "look worried", and the robot sends back when you tap or hold it. So the robot stays cheap.
+
 ### How it spots bad posture
-1. A pose model runs on your laptop and finds your head, shoulders and face in every webcam frame.
-2. You sit up straight once so Nudge can calibrate. It learns what your good posture looks like from where your camera sits, so it never compares you to some average body.
-3. Every frame is checked against that: how far your head has dropped toward your shoulders, how far it’s pushed forward, whether you’re leaning in or tilting, and how close you are to the screen.
-4. The readings are smoothed out, and a problem has to last a few seconds before anything happens. That’s why reaching for a drink or glancing at a second screen doesn’t set it off.
-5. The result is one simple state: good, warning, bad or away. That state decides the robot’s face and light.
+A pose model on the laptop finds your head, shoulders and face in the webcam picture. First you sit up straight once so it knows what good looks like for you and your camera angle.
+
+After that it keeps comparing: is your head dropping or going forward, are you leaning or tilted, are you too close to the screen. It smooths this out and waits a few seconds, otherwise it would go off every time you moved. Then it decides if you're good, warning, bad or away, and the robot reacts.
 
 ### The Nudge assistant
-The wake word and speech-to-text run on your laptop, so your voice doesn’t get uploaded. Only the text of what you asked goes to a language model, along with a bit of context like the time and today’s posture summary. It can use tools like timers, reminders, your calendar and web search. Anything risky needs you to say “yes” first. It talks back through your laptop speakers.
+The wake word and speech to text run on the laptop, so your voice isn't uploaded. Only the text goes to a language model, plus the time and how your posture's been today. It can do timers, reminders, calendar and web search. If it's about to do something risky it asks you first and you have to say yes. It answers through the laptop speakers.
 
 ## Hardware
 ### The board
